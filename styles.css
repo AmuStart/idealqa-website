@@ -1,13 +1,22 @@
 body {
+    background-color: #f5f7fa;
     font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: white;
     max-width: 1000px;
-    margin: auto;
+    margin: 40px auto;
     padding: 40px;
-    line-height: 1.6;
+    border-radius: 8px;
 }
 
 h1 {
     color: #1565c0;
+}
+
+h2 {
+    color: #1f2937;
 }
 
 section {
@@ -27,6 +36,3 @@ p {
     line-height: 1.6;
 }
 
-body {
-    background-color: yellow;
-}
