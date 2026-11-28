@@ -1,14 +1,17 @@
 body {
-    background-color: #f5f7fa;
+    background: #f5f7fa;
     font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.7;
 }
 
 .container {
-    background-color: white;
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 40px auto;
-    padding: 40px;
-    border-radius: 8px;
+    padding: 50px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
 
 .contact-panel {
@@ -20,12 +23,17 @@ body {
     border-left: 4px solid #1565c0;
 }
 
-h1, h2 {
-    color: #1565c0;
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    border-bottom: 3px solid #1f63c3;
+    padding-bottom: 10px;
 }
 
 section {
-    margin-bottom: 40px;
+    margin-bottom: 60px;
 }
 
 h2 {
