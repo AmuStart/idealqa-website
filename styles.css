@@ -49,3 +49,30 @@ p {
     line-height: 1.6;
 }
 
+.header {
+    text-align: center;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 80px auto 30px auto;
+}
+
+.title-block h1 {
+    margin: 0;
+}
+
+.title-block h2 {
+    margin: 5px 0 0 0;
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+.tagline {
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
